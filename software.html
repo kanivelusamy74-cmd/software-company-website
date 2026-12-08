@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software Company Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+        }
+
+        header {
+            background-color: #142b50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #263f68;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #00a8cc;
+        }
+
+        .banner {
+            background-color: #dceaff;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .banner h1 {
+            color: #142b50;
+            font-size: 40px;
+        }
+
+        .banner p {
+            font-size: 20px;
+            color: #333;
+        }
+
+        .banner img {
+            width: 60%;
+            height: 250px;
+            border-radius: 15px;
+        }
+
+        section {
+            padding: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #142b50;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .box {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        .box img {
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        .box h3 {
+            color: #0077b6;
+        }
+
+        .video video {
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        .contact {
+            background-color: #dceaff;
+        }
+
+        footer {
+            background-color: #142b50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #142b50;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TECH SOLUTIONS</h1>
+        <p>Innovative Software Development Company</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="banner" id="home">
+        <h1>Welcome to Tech Solutions</h1>
+
+        <p>
+            We Create Smart Software Solutions
+            for a Better Future.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+             alt="Software Development">
+
+        <br><br>
+
+        <button onclick="location.href='#contact'">
+            Contact Us
+        </button>
+    </div>
+
+    <section id="about">
+        <h2>About Our Company</h2>
+
+        <p>
+            Tech Solutions is a leading software development
+            company providing innovative and reliable
+            technology solutions.
+
+            Our goal is to help businesses grow through
+            modern software, web development and technology.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services">
+
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=500"
+                     alt="Web Development">
+
+                <h3>Web Development</h3>
+
+                <p>
+                    We create attractive and responsive
+                    websites for businesses.
+                </p>
+            </div>
+
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9?w=500"
+                     alt="Mobile Application">
+
+                <h3>App Development</h3>
+
+                <p>
+                    We develop user-friendly mobile
+                    applications.
+                </p>
+            </div>
+
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500"
+                     alt="Software Security">
+
+                <h3>Software Solutions</h3>
+
+                <p>
+                    We provide secure and powerful
+                    software solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="video" id="video">
+        <h2>Our Company Video</h2>
+
+        <p>Watch our technology and software development video.</p>
+
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4">
+
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: techsolutions@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Address: Chennai, Tamil Nadu, India</p>
+
+        <button onclick="window.location.href='mailto:techsolutions@gmail.com'">
+            Send Email
+        </button>
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2026 Tech Solutions.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
